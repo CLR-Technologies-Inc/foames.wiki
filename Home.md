@@ -1,4 +1,4 @@
-**FoaMES** (Free Open-source Agentic MES) is a manufacturing execution system built as a [Frappe](https://frappe.io/framework) app. It reads your machines, keeps an honest record of what happened did, computes OEE, shows the floor live, and raises findings for people to act on. It runs with ERPNext on the same site, with SAP S/4HANA or another system through an adapter, or with no ERP at all.
+**FoaMES** (Free Open-source Agentic MES) is a manufacturing execution system built as a [Frappe](https://frappe.io/framework) app. It reads your machines, keeps an honest record of what they did, computes OEE, shows the floor live, and raises findings for people to act on. It runs with ERPNext on the same site, with SAP S/4HANA or another system through an adapter, or with no ERP at all.
 
 This wiki is for people who are new to FoaMES. It is organised the [Diátaxis](https://diataxis.fr/) way, so pick the kind of page that matches what you need right now:
 
